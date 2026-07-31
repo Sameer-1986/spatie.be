@@ -1,7 +1,8 @@
 # The source code of spatie.be
 
 [![Tests](https://github.com/spatie/spatie.be/actions/workflows/run-tests.yml/badge.svg)](https://github.com/spatie/spatie.be/actions/workflows/run-tests.yml)
-[![Tuple](https://img.shields.io/badge/Pairing%20with-Tuple-5A67D8)](https://tuple.app) 
+[![Tuple](https://img.shields.io/badge/Pairing%20with-Tuple-5A67D8)](https://tuple.app) [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FSameer-1986%2Fspatie.be.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FSameer-1986%2Fspatie.be?ref=badge_shield)
+
 
 This repo contains the source code of [our company website](https://spatie.be). [This blog post series at freek.dev](https://freek.dev/1789-selling-digital-products-using-laravel-part-1-intro-a-tour-of-spatiebe) contains a lot of info on how this code works.
 
@@ -23,6 +24,9 @@ This website was principally designed by [Willem Van Bockstal](https://github.co
 -   The content and design are under [exclusive copyright](https://choosealicense.com/no-license/)
 
 If you'd like to reuse or repost something, feel free to hit us up at info@spatie.be. Please remember that the design is not meant to be forked!
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FSameer-1986%2Fspatie.be.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FSameer-1986%2Fspatie.be?ref=badge_large)
 
 ## License
 
